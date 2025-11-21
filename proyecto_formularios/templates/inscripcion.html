@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inscripcion</title>
+  <link rel="stylesheet" href="../statics/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Inscripcion</h1>
+      <p>Rellena el formulario para completar su registro.</p>
+    </header>
+
+    <section class="form-card">
+      <figure class="example-figure">
+        <img src="../statics/images/proyec-icon.png" alt="Ejemplo del formulario de inscripcion" class="example-img" />
+      </figure>
+
+      <form id="inscripcion-form" class="form">
+        <label for="firstName">Nombre</label>
+        <input id="firstName" name="firstName" type="text" placeholder="First Name" required />
+
+        <label for="lastName">Apellido</label>
+        <input id="lastName" name="lastName" type="text" placeholder="Last Name" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+        <fieldset>
+          <legend>Course</legend>
+          <label><input type="radio" name="course" value="Python" required /> Python</label>
+          <label><input type="radio" name="course" value="Java" /> Java</label>
+          <label><input type="radio" name="course" value="SQL" /> SQL</label>
+          <label><input type="radio" name="course" value="CSS" /> CSS</label>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="primary-btn">Registarse</button>
+          <button type="button" class="secondary-btn" onclick="location.href='../index.html'">Inicio</button>
+        </div>
+
+        <div id="inscripcion-result" class="result"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="../js/inscripcion.js"></script>
+</body>
+</html>

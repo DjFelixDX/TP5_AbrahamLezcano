@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Examen de Informatica</title>
+  <link rel="stylesheet" href="../statics/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Examen de Informatica</h1>
+      <p>Contesta las preguntas y presiona ENVIAR para obtener tu calificacion.</p>
+    </header>
+
+    <section class="form-card">
+      <figure class="example-figure">
+        <img src="../statics/images/exam-icon.png" alt="Ejemplo del examen" class="example-img" />
+      </figure>
+
+      <form id="examen-form" class="form">
+        <ol>
+          <li>
+            <p>¿Cual es el lenguaje de programacion más usado?</p>
+            <label><input type="radio" name="q1" value="Python" required /> Python</label>
+            <label><input type="radio" name="q1" value="Java" /> Java</label>
+            <label><input type="radio" name="q1" value="C++" /> C++</label>
+            <label><input type="radio" name="q1" value="Ruby" /> Ruby</label>
+          </li>
+
+          <li>
+            <p>¿El hardware es la parte física de un computador?</p>
+            <label><input type="radio" name="q2" value="Verdadero" required /> Verdadero</label>
+            <label><input type="radio" name="q2" value="Falso" /> Falso</label>
+          </li>
+
+          <li>
+            <p>¿Qué es HTML?</p>
+            <input type="text" id="q3" name="q3" placeholder="Respuesta corta" required />
+          </li>
+
+          <li>
+            <p>¿Qué significa CPU?</p>
+            <label><input type="radio" name="q4" value="Central Processing Unit" required /> Central Processing Unit</label>
+            <label><input type="radio" name="q4" value="Computer Program Unit" /> Computer Program Unit</label>
+            <label><input type="radio" name="q4" value="Control Processing Unit" /> Control Processing Unit</label>
+            <label><input type="radio" name="q4" value="Central Process Unit" /> Central Process Unit</label>
+          </li>
+
+          <li>
+            <p>¿El sistema operativo es un software?</p>
+            <label><input type="radio" name="q5" value="Verdadero" required /> Verdadero</label>
+            <label><input type="radio" name="q5" value="Falso" /> Falso</label>
+          </li>
+        </ol>
+
+        <div class="form-actions">
+          <button type="submit" class="primary-btn">ENVIAR</button>
+          <button type="button" class="secondary-btn" onclick="location.href='../index.html'">Inicio</button>
+        </div>
+
+        <div id="examen-result" class="result"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="../js/examen.js"></script>
+</body>
+</html>

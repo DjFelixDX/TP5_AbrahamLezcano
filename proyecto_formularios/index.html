@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Proyecto Formularios</title>
+  <link rel="stylesheet" href="statics/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1 class="project-title">Proyecto Formularios</h1>
+      <p class="project-desc">Una pequeña web que incluye un formulario de inscripcion y un examen basico de informatica.</p>
+    </header>
+
+    <section class="welcome-card">
+      <div id="welcome-message" class="welcome-message">Bienvenido/a — por favor presiona Iniciar para comenzar</div>
+      <div id="user-name" class="user-name"></div>
+      <div class="welcome-actions">
+        <button id="btn-start" class="primary-btn">Iniciar</button>
+        <button id="btn-inscripciones" class="secondary-btn" onclick="location.href='templates/inscripcion.html'">Inscripciones</button>
+        <button id="btn-examen" class="secondary-btn" onclick="location.href='templates/examen.html'">Examenes</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Abraham Lezcano - Proyecto de formularios</small>
+    </footer>
+  </main>
+
+  <script src="js/script_bienvenida.js"></script>
+</body>
+</html>
